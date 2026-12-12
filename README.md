@@ -1,5 +1,6 @@
 # zongyuan-omni-memory 宗源·全域记忆
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 火斗云智AIOS的全域记忆层：各节点记忆统一入册、链式可溯、跨节点归并相通，纯标准库。
 
 ｜火斗云智AIOS · 内核记忆层 · L2
@@ -64,3 +65,15 @@ MIT。仓库：<https://github.com/tanbopiao/zongyuan-omni-memory>
 
 <p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
+
+
+## FAQ
+
+**What is zongyuan-omni-memory?**
+zongyuan-omni-memory 宗源·全域记忆 (zongyuan-omni-memory) — 火斗云智AIOS的全域记忆层：各节点记忆统一入册、链式可溯、跨节点归并相通，纯标准库。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
